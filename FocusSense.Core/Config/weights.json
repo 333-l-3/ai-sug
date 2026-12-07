@@ -1,0 +1,33 @@
+{
+  "Sources": {
+    "CaretLine": 1.0,
+    "ControlName": 0.85,
+    "WindowTitle": 0.70,
+    "FullText": 0.60,
+    "ProcessName": 0.50,
+    "Dwell": 0.40
+  },
+  "Recency": {
+    "CaretLine": 1.0,
+    "ControlName": 0.9,
+    "WindowTitle": 0.8,
+    "FullText": 0.6,
+    "ProcessName": 0.5,
+    "Dwell": 0.7
+  },
+  "Signals": [
+    { "Id": "win_path", "Tag": "file", "Pattern": "[A-Za-z]:\\\\[^\\s<>|*?]+", "Sources": ["CaretLine", "FullText"], "Strength": 0.95 },
+    { "Id": "url", "Tag": "file", "Pattern": "https?://[^\\s]+", "Sources": ["CaretLine"], "Strength": 0.90 },
+    { "Id": "filename_ext", "Tag": "file", "Pattern": "\\.(docx?|xlsx?|pptx?|pdf|py|cs|java|md|txt|zip|rar)\\b", "Sources": ["CaretLine"], "Strength": 0.70 },
+    { "Id": "strong_error", "Tag": "error", "Pattern": "Traceback|Exception|Unhandled|Stack ?trace|0x[0-9A-Fa-f]{8}|NullReference|SyntaxError|IndexError|TypeError|ValueError|cannot open|could not|permission denied|not found", "Sources": ["CaretLine", "FullText"], "Strength": 0.90 },
+    { "Id": "weak_error", "Tag": "error", "Pattern": "错误|失败|无法|不能|异常|报错|超时|拒绝访问|打不开|找不到", "Sources": ["CaretLine"], "Strength": 0.60 },
+    { "Id": "deadline", "Tag": "schedule", "Pattern": "今天|明天|后天|本周|下周|周[一二三四五六日天]|截止|deadline|待办|todo|提醒|提交|报名", "Sources": ["CaretLine"], "Strength": 0.60 },
+    { "Id": "clock", "Tag": "schedule", "Pattern": "\\d{1,2}\\s*[:：]\\s*\\d{1,2}|\\d{1,2}\\s*月\\s*\\d{1,2}\\s*[日号]", "Sources": ["CaretLine"], "Strength": 0.55 },
+    { "Id": "question", "Tag": "explain", "Pattern": "怎么|为什么|如何|怎么办|[?？]", "Sources": ["CaretLine"], "Strength": 0.45 },
+    { "Id": "code_hint", "Tag": "code", "Pattern": "(def |class |return |= |;|\\{|\\}|function\\s)", "Sources": ["CaretLine"], "Strength": 0.45 }
+  ],
+  "Thresholds": { "RuleLed": 0.65, "Hybrid": 0.35, "Gap": 0.15 },
+  "MaxEvidence": 6,
+  "ContextWindowLines": 3,
+  "CorroborationBonus": 0.15
+}
