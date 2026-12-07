@@ -1,0 +1,71 @@
+# ===== .NET / WPF 构建产物 =====
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+build/
+out/
+artifacts/
+
+# ===== Visual Studio =====
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+*.userprefs
+
+# ===== .NET 新格式 =====
+*.slnx.user
+
+# ===== NuGet =====
+*.nupkg
+*.snupkg
+packages/
+!packages/build/
+project.lock.json
+project.fragment.lock.json
+
+# ===== 测试 =====
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+*.coveragexml
+coverage/
+TestResults/
+
+# ===== ReSharper / Rider / VS Code =====
+_ReSharper*/
+*.DotSettings.user
+.idea/
+.vscode/
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# ===== 日志 / 临时 =====
+*.log
+*.tmp
+*.cache
+*.bak
+*.swp
+*.pid
+
+# ===== 系统 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 环境 / 密钥 =====
+.env
+.env.*
+!.env.example
+*.pfx
+*.key
+secrets.json
+appsettings.Development.json

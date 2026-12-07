@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../FocusSense.Core/FocusSense.Core.csproj" Id="e0252817-ffb7-470f-a5bd-364d748e2a55" />
+  <Project Path="WpfApp1.csproj" Id="37dd21a1-aaaf-4d74-9b2c-476dc28e1a5a" />
+</Solution>
